@@ -1,0 +1,65 @@
+
+foo.o:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+   0:	fe010113          	addi	x2,x2,-32
+   4:	00112e23          	sw	x1,28(x2)
+   8:	00a00513          	addi	x10,x0,10
+   c:	024000ef          	jal	x1,0x30
+  10:	00a12623          	sw	x10,12(x2)
+  14:	00c12503          	lw	x10,12(x2)
+  18:	07c000ef          	jal	x1,0x94
+  1c:	00050793          	addi	x15,x10,0
+  20:	00078513          	addi	x10,x15,0
+  24:	01c12083          	lw	x1,28(x2)
+  28:	02010113          	addi	x2,x2,32
+  2c:	00008067          	jalr	x0,0(x1)
+  30:	fe010113          	addi	x2,x2,-32
+  34:	00112e23          	sw	x1,28(x2)
+  38:	00812c23          	sw	x8,24(x2)
+  3c:	00a12623          	sw	x10,12(x2)
+  40:	00c12703          	lw	x14,12(x2)
+  44:	00100793          	addi	x15,x0,1
+  48:	00e7c663          	blt	x15,x14,0x54
+  4c:	00c12783          	lw	x15,12(x2)
+  50:	0300006f          	jal	x0,0x80
+  54:	00c12783          	lw	x15,12(x2)
+  58:	fff78793          	addi	x15,x15,-1
+  5c:	00078513          	addi	x10,x15,0
+  60:	fd1ff0ef          	jal	x1,0x30
+  64:	00050413          	addi	x8,x10,0
+  68:	00c12783          	lw	x15,12(x2)
+  6c:	ffe78793          	addi	x15,x15,-2
+  70:	00078513          	addi	x10,x15,0
+  74:	fbdff0ef          	jal	x1,0x30
+  78:	00050793          	addi	x15,x10,0
+  7c:	00f407b3          	add	x15,x8,x15
+  80:	00078513          	addi	x10,x15,0
+  84:	01c12083          	lw	x1,28(x2)
+  88:	01812403          	lw	x8,24(x2)
+  8c:	02010113          	addi	x2,x2,32
+  90:	00008067          	jalr	x0,0(x1)
+  94:	fe010113          	addi	x2,x2,-32
+  98:	00112e23          	sw	x1,28(x2)
+  9c:	00a12623          	sw	x10,12(x2)
+  a0:	00c12703          	lw	x14,12(x2)
+  a4:	03700793          	addi	x15,x0,55
+  a8:	00f71863          	bne	x14,x15,0xb8
+  ac:	024000ef          	jal	x1,0xd0
+  b0:	00050793          	addi	x15,x10,0
+  b4:	00c0006f          	jal	x0,0xc0
+  b8:	024000ef          	jal	x1,0xdc
+  bc:	00050793          	addi	x15,x10,0
+  c0:	00078513          	addi	x10,x15,0
+  c4:	01c12083          	lw	x1,28(x2)
+  c8:	02010113          	addi	x2,x2,32
+  cc:	00008067          	jalr	x0,0(x1) # jmp x1c
+  d0:	00100793          	addi	x15,x0,1
+  d4:	00078513          	addi	x10,x15,0
+  d8:	00008067          	jalr	x0,0(x1)
+  dc:	00000793          	addi	x15,x0,0
+  e0:	00078513          	addi	x10,x15,0
+  e4:	00008067          	jalr	x0,0(x1)

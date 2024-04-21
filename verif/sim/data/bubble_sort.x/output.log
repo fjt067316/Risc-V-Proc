@@ -1,0 +1,15 @@
+%Error: Cannot find file containing module: /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv
+        ... Looked in:
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/design//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/design//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.v
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/design//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.v
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.v
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/sim/verilator/../data/bubble_sort.x//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/sim/verilator/../data/bubble_sort.x//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.v
+             /mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/sim/verilator/../data/bubble_sort.x//mnt/c/Users/pigpe/Documents/ece320/jfolkins-pd6/verif/tests/../data/bubble_sort.x.sv.sv
+%Error: Exiting due to 1 error(s)

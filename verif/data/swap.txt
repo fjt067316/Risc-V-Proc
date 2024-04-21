@@ -1,0 +1,80 @@
+
+foo.o:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+   0:	fe010113          	addi	x2,x2,-32
+   4:	00112e23          	sw	x1,28(x2)
+   8:	00500793          	addi	x15,x0,5
+   c:	00f12223          	sw	x15,4(x2)
+  10:	00900793          	addi	x15,x0,9
+  14:	00f12023          	sw	x15,0(x2)      # x2[0] = 9
+  18:	00410793          	addi	x15,x2,4
+  1c:	00f12623          	sw	x15,12(x2)  # WHY IS THIS WRITTING 9 in wb stage?
+  20:	00010793          	addi	x15,x2,0
+  24:	00f12423          	sw	x15,8(x2)
+  28:	00812583          	lw	x11,8(x2)   #x11 = 010fffe0 = &x2[0]
+  2c:	00c12503          	lw	x10,12(x2)  #x10 = &x2[4] = 010fffe4
+  30:	044000ef          	jal	x1,0x74
+
+  34:	00c12783          	lw	x15,12(x2)
+  38:	0007a783          	lw	x15,0(x15)
+  3c:	00f12223          	sw	x15,4(x2)
+  40:	00812783          	lw	x15,8(x2)
+  44:	0007a783          	lw	x15,0(x15)
+  48:	00f12023          	sw	x15,0(x2)
+  4c:	00412703          	lw	x14,4(x2)
+  50:	00012783          	lw	x15,0(x2)      #x15 = 9
+  54:	00f707b3          	add	x15,x14,x15
+  58:	00078513          	addi	x10,x15,0   #x10 = x15
+  5c:	058000ef          	jal	x1,0xb4 # last one , x10 = ?
+
+  60:	00050793          	addi	x15,x10,0
+  64:	00078513          	addi	x10,x15,0
+  68:	01c12083          	lw	x1,28(x2)
+  6c:	02010113          	addi	x2,x2,32
+  70:	00008067          	jalr	x0,0(x1)
+
+  74:	fe010113          	addi	x2,x2,-32 # x2' = 010fffc0
+  78:	00a12623          	sw	x10,12(x2)    # x2'[12] = &x2[4]
+  7c:	00b12423          	sw	x11,8(x2)      # x2'[8] = &x2[0]
+  80:	00c12783          	lw	x15,12(x2)     # x15 = &x2[4]
+  84:	0007a783          	lw	x15,0(x15)     # x15 = x2[4] = 5 !!!!!!!!!
+  88:	00f12e23          	sw	x15,28(x2)     # x2'[28] = x2[4] = 5
+  8c:	00812783          	lw	x15,8(x2)
+  90:	0007a703          	lw	x14,0(x15)
+  94:	00c12783          	lw	x15,12(x2)
+  98:	00e7a023          	sw	x14,0(x15)
+  9c:	00812783          	lw	x15,8(x2)
+  a0:	01c12703          	lw	x14,28(x2)
+  a4:	00e7a023          	sw	x14,0(x15)
+  a8:	00000013          	addi	x0,x0,0
+  ac:	02010113          	addi	x2,x2,32
+  b0:	00008067          	jalr	x0,0(x1)       # goto x34
+
+  b4:	fe010113          	addi	x2,x2,-32
+  b8:	00112e23          	sw	x1,28(x2)
+  bc:	00a12623          	sw	x10,12(x2)     # x10 = x2 + 9 = 010fffe9???
+  c0:	00c12703          	lw	x14,12(x2)
+  c4:	00e00793          	addi	x15,x0,14
+  c8:	00f71863          	bne	x14,x15,0xd8 # hit goto fail routine
+  cc:	024000ef          	jal	x1,0xf0     # goto f0 ------> we won
+
+  d0:	00050793          	addi	x15,x10,0
+  d4:	00c0006f          	jal	x0,0xe0
+  d8:	024000ef          	jal	x1,0xfc # fail routine infinte loop
+  dc:	00050793          	addi	x15,x10,0
+  
+  e0:	00078513          	addi	x10,x15,0
+  e4:	01c12083          	lw	x1,28(x2)
+  e8:	02010113          	addi	x2,x2,32
+  ec:	00008067          	jalr	x0,0(x1)
+
+  f0:	00100793          	addi	x15,x0,1 
+  f4:	00078513          	addi	x10,x15,0
+  f8:	00008067          	jalr	x0,0(x1)       # goto d0
+  fc:	00000793          	addi	x15,x0,0
+ 100:	00078513          	addi	x10,x15,0
+ 104:	00008067          	jalr	x0,0(x1)

@@ -1,0 +1,329 @@
+
+foo.o:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000000000 <.text>:
+   0:	00000093          	addi	x1,x0,0
+   4:	00000113          	addi	x2,x0,0
+   8:	00208f33          	add	x30,x1,x2
+   c:	00000e93          	addi	x29,x0,0
+  10:	00200193          	addi	x3,x0,2
+  14:	4ddf1663          	bne	x30,x29,0x4e0
+  18:	00100093          	addi	x1,x0,1
+  1c:	00100113          	addi	x2,x0,1
+  20:	00208f33          	add	x30,x1,x2
+  24:	00200e93          	addi	x29,x0,2
+  28:	00300193          	addi	x3,x0,3
+  2c:	4bdf1a63          	bne	x30,x29,0x4e0
+  30:	00300093          	addi	x1,x0,3
+  34:	00700113          	addi	x2,x0,7
+  38:	00208f33          	add	x30,x1,x2
+  3c:	00a00e93          	addi	x29,x0,10
+  40:	00400193          	addi	x3,x0,4
+  44:	49df1e63          	bne	x30,x29,0x4e0
+  48:	00000093          	addi	x1,x0,0
+  4c:	ffff8137          	lui	x2,0xffff8
+  50:	00208f33          	add	x30,x1,x2
+  54:	ffff8eb7          	lui	x29,0xffff8
+  58:	00500193          	addi	x3,x0,5
+  5c:	49df1263          	bne	x30,x29,0x4e0
+  60:	800000b7          	lui	x1,0x80000
+  64:	00000113          	addi	x2,x0,0
+  68:	00208f33          	add	x30,x1,x2
+  6c:	80000eb7          	lui	x29,0x80000
+  70:	00600193          	addi	x3,x0,6
+  74:	47df1663          	bne	x30,x29,0x4e0
+  78:	800000b7          	lui	x1,0x80000
+  7c:	ffff8137          	lui	x2,0xffff8
+  80:	00208f33          	add	x30,x1,x2
+  84:	7fff8eb7          	lui	x29,0x7fff8
+  88:	00700193          	addi	x3,x0,7
+  8c:	45df1a63          	bne	x30,x29,0x4e0
+  90:	00000093          	addi	x1,x0,0
+  94:	00008137          	lui	x2,0x8
+  98:	fff10113          	addi	x2,x2,-1 # 0x7fff
+  9c:	00208f33          	add	x30,x1,x2
+  a0:	00008eb7          	lui	x29,0x8
+  a4:	fffe8e93          	addi	x29,x29,-1 # 0x7fff
+  a8:	00800193          	addi	x3,x0,8
+  ac:	43df1a63          	bne	x30,x29,0x4e0
+  b0:	800000b7          	lui	x1,0x80000
+  b4:	fff08093          	addi	x1,x1,-1 # 0xffffffff7fffffff
+  b8:	00000113          	addi	x2,x0,0
+  bc:	00208f33          	add	x30,x1,x2
+  c0:	80000eb7          	lui	x29,0x80000
+  c4:	fffe8e93          	addi	x29,x29,-1 # 0xffffffff7fffffff
+  c8:	00900193          	addi	x3,x0,9
+  cc:	41df1a63          	bne	x30,x29,0x4e0
+  d0:	800000b7          	lui	x1,0x80000
+  d4:	fff08093          	addi	x1,x1,-1 # 0xffffffff7fffffff
+  d8:	00008137          	lui	x2,0x8
+  dc:	fff10113          	addi	x2,x2,-1 # 0x7fff
+  e0:	00208f33          	add	x30,x1,x2
+  e4:	80008eb7          	lui	x29,0x80008
+  e8:	ffee8e93          	addi	x29,x29,-2 # 0xffffffff80007ffe
+  ec:	00a00193          	addi	x3,x0,10
+  f0:	3fdf1863          	bne	x30,x29,0x4e0
+  f4:	800000b7          	lui	x1,0x80000
+  f8:	00008137          	lui	x2,0x8
+  fc:	fff10113          	addi	x2,x2,-1 # 0x7fff
+ 100:	00208f33          	add	x30,x1,x2
+ 104:	80008eb7          	lui	x29,0x80008
+ 108:	fffe8e93          	addi	x29,x29,-1 # 0xffffffff80007fff
+ 10c:	00b00193          	addi	x3,x0,11
+ 110:	3ddf1863          	bne	x30,x29,0x4e0
+ 114:	800000b7          	lui	x1,0x80000
+ 118:	fff08093          	addi	x1,x1,-1 # 0xffffffff7fffffff
+ 11c:	ffff8137          	lui	x2,0xffff8
+ 120:	00208f33          	add	x30,x1,x2
+ 124:	7fff8eb7          	lui	x29,0x7fff8
+ 128:	fffe8e93          	addi	x29,x29,-1 # 0x7fff7fff
+ 12c:	00c00193          	addi	x3,x0,12
+ 130:	3bdf1863          	bne	x30,x29,0x4e0
+ 134:	00000093          	addi	x1,x0,0
+ 138:	fff00113          	addi	x2,x0,-1
+ 13c:	00208f33          	add	x30,x1,x2
+ 140:	fff00e93          	addi	x29,x0,-1
+ 144:	00d00193          	addi	x3,x0,13
+ 148:	39df1c63          	bne	x30,x29,0x4e0
+ 14c:	fff00093          	addi	x1,x0,-1
+ 150:	00100113          	addi	x2,x0,1
+ 154:	00208f33          	add	x30,x1,x2
+ 158:	00000e93          	addi	x29,x0,0
+ 15c:	00e00193          	addi	x3,x0,14
+ 160:	39df1063          	bne	x30,x29,0x4e0
+ 164:	fff00093          	addi	x1,x0,-1
+ 168:	fff00113          	addi	x2,x0,-1
+ 16c:	00208f33          	add	x30,x1,x2
+ 170:	ffe00e93          	addi	x29,x0,-2
+ 174:	00f00193          	addi	x3,x0,15
+ 178:	37df1463          	bne	x30,x29,0x4e0
+ 17c:	00100093          	addi	x1,x0,1
+ 180:	80000137          	lui	x2,0x80000
+ 184:	fff10113          	addi	x2,x2,-1 # 0xffffffff7fffffff
+ 188:	00208f33          	add	x30,x1,x2
+ 18c:	80000eb7          	lui	x29,0x80000
+ 190:	01000193          	addi	x3,x0,16
+ 194:	35df1663          	bne	x30,x29,0x4e0
+ 198:	00d00093          	addi	x1,x0,13
+ 19c:	00b00113          	addi	x2,x0,11
+ 1a0:	002080b3          	add	x1,x1,x2
+ 1a4:	01800e93          	addi	x29,x0,24
+ 1a8:	01100193          	addi	x3,x0,17
+ 1ac:	33d09a63          	bne	x1,x29,0x4e0
+ 1b0:	00e00093          	addi	x1,x0,14
+ 1b4:	00b00113          	addi	x2,x0,11
+ 1b8:	00208133          	add	x2,x1,x2
+ 1bc:	01900e93          	addi	x29,x0,25
+ 1c0:	01200193          	addi	x3,x0,18
+ 1c4:	31d11e63          	bne	x2,x29,0x4e0
+ 1c8:	00d00093          	addi	x1,x0,13
+ 1cc:	001080b3          	add	x1,x1,x1
+ 1d0:	01a00e93          	addi	x29,x0,26
+ 1d4:	01300193          	addi	x3,x0,19
+ 1d8:	31d09463          	bne	x1,x29,0x4e0
+ 1dc:	00000213          	addi	x4,x0,0
+ 1e0:	00d00093          	addi	x1,x0,13
+ 1e4:	00b00113          	addi	x2,x0,11
+ 1e8:	00208f33          	add	x30,x1,x2
+ 1ec:	000f0313          	addi	x6,x30,0
+ 1f0:	00120213          	addi	x4,x4,1 # 0x1
+ 1f4:	00200293          	addi	x5,x0,2
+ 1f8:	fe5214e3          	bne	x4,x5,0x1e0
+ 1fc:	01800e93          	addi	x29,x0,24
+ 200:	01400193          	addi	x3,x0,20
+ 204:	2dd31e63          	bne	x6,x29,0x4e0
+ 208:	00000213          	addi	x4,x0,0
+ 20c:	00e00093          	addi	x1,x0,14
+ 210:	00b00113          	addi	x2,x0,11
+ 214:	00208f33          	add	x30,x1,x2
+ 218:	00000013          	addi	x0,x0,0
+ 21c:	000f0313          	addi	x6,x30,0
+ 220:	00120213          	addi	x4,x4,1 # 0x1
+ 224:	00200293          	addi	x5,x0,2
+ 228:	fe5212e3          	bne	x4,x5,0x20c
+ 22c:	01900e93          	addi	x29,x0,25
+ 230:	01500193          	addi	x3,x0,21
+ 234:	2bd31663          	bne	x6,x29,0x4e0
+ 238:	00000213          	addi	x4,x0,0
+ 23c:	00f00093          	addi	x1,x0,15
+ 240:	00b00113          	addi	x2,x0,11
+ 244:	00208f33          	add	x30,x1,x2
+ 248:	00000013          	addi	x0,x0,0
+ 24c:	00000013          	addi	x0,x0,0
+ 250:	000f0313          	addi	x6,x30,0
+ 254:	00120213          	addi	x4,x4,1 # 0x1
+ 258:	00200293          	addi	x5,x0,2
+ 25c:	fe5210e3          	bne	x4,x5,0x23c
+ 260:	01a00e93          	addi	x29,x0,26
+ 264:	01600193          	addi	x3,x0,22
+ 268:	27d31c63          	bne	x6,x29,0x4e0
+ 26c:	00000213          	addi	x4,x0,0
+ 270:	00d00093          	addi	x1,x0,13
+ 274:	00b00113          	addi	x2,x0,11
+ 278:	00208f33          	add	x30,x1,x2
+ 27c:	00120213          	addi	x4,x4,1 # 0x1
+ 280:	00200293          	addi	x5,x0,2
+ 284:	fe5216e3          	bne	x4,x5,0x270
+ 288:	01800e93          	addi	x29,x0,24
+ 28c:	01700193          	addi	x3,x0,23
+ 290:	25df1863          	bne	x30,x29,0x4e0
+ 294:	00000213          	addi	x4,x0,0
+ 298:	00e00093          	addi	x1,x0,14
+ 29c:	00b00113          	addi	x2,x0,11
+ 2a0:	00000013          	addi	x0,x0,0
+ 2a4:	00208f33          	add	x30,x1,x2
+ 2a8:	00120213          	addi	x4,x4,1 # 0x1
+ 2ac:	00200293          	addi	x5,x0,2
+ 2b0:	fe5214e3          	bne	x4,x5,0x298
+ 2b4:	01900e93          	addi	x29,x0,25
+ 2b8:	01800193          	addi	x3,x0,24
+ 2bc:	23df1263          	bne	x30,x29,0x4e0
+ 2c0:	00000213          	addi	x4,x0,0
+ 2c4:	00f00093          	addi	x1,x0,15
+ 2c8:	00b00113          	addi	x2,x0,11
+ 2cc:	00000013          	addi	x0,x0,0
+ 2d0:	00000013          	addi	x0,x0,0
+ 2d4:	00208f33          	add	x30,x1,x2
+ 2d8:	00120213          	addi	x4,x4,1 # 0x1
+ 2dc:	00200293          	addi	x5,x0,2
+ 2e0:	fe5212e3          	bne	x4,x5,0x2c4
+ 2e4:	01a00e93          	addi	x29,x0,26
+ 2e8:	01900193          	addi	x3,x0,25
+ 2ec:	1fdf1a63          	bne	x30,x29,0x4e0
+ 2f0:	00000213          	addi	x4,x0,0
+ 2f4:	00d00093          	addi	x1,x0,13
+ 2f8:	00000013          	addi	x0,x0,0
+ 2fc:	00b00113          	addi	x2,x0,11
+ 300:	00208f33          	add	x30,x1,x2
+ 304:	00120213          	addi	x4,x4,1 # 0x1
+ 308:	00200293          	addi	x5,x0,2
+ 30c:	fe5214e3          	bne	x4,x5,0x2f4
+ 310:	01800e93          	addi	x29,x0,24
+ 314:	01a00193          	addi	x3,x0,26
+ 318:	1ddf1463          	bne	x30,x29,0x4e0
+ 31c:	00000213          	addi	x4,x0,0
+ 320:	00e00093          	addi	x1,x0,14
+ 324:	00000013          	addi	x0,x0,0
+ 328:	00b00113          	addi	x2,x0,11
+ 32c:	00000013          	addi	x0,x0,0
+ 330:	00208f33          	add	x30,x1,x2
+ 334:	00120213          	addi	x4,x4,1 # 0x1
+ 338:	00200293          	addi	x5,x0,2
+ 33c:	fe5212e3          	bne	x4,x5,0x320
+ 340:	01900e93          	addi	x29,x0,25
+ 344:	01b00193          	addi	x3,x0,27
+ 348:	19df1c63          	bne	x30,x29,0x4e0
+ 34c:	00000213          	addi	x4,x0,0
+ 350:	00f00093          	addi	x1,x0,15
+ 354:	00000013          	addi	x0,x0,0
+ 358:	00000013          	addi	x0,x0,0
+ 35c:	00b00113          	addi	x2,x0,11
+ 360:	00208f33          	add	x30,x1,x2
+ 364:	00120213          	addi	x4,x4,1 # 0x1
+ 368:	00200293          	addi	x5,x0,2
+ 36c:	fe5212e3          	bne	x4,x5,0x350
+ 370:	01a00e93          	addi	x29,x0,26
+ 374:	01c00193          	addi	x3,x0,28
+ 378:	17df1463          	bne	x30,x29,0x4e0
+ 37c:	00000213          	addi	x4,x0,0
+ 380:	00b00113          	addi	x2,x0,11
+ 384:	00d00093          	addi	x1,x0,13
+ 388:	00208f33          	add	x30,x1,x2
+ 38c:	00120213          	addi	x4,x4,1 # 0x1
+ 390:	00200293          	addi	x5,x0,2
+ 394:	fe5216e3          	bne	x4,x5,0x380
+ 398:	01800e93          	addi	x29,x0,24
+ 39c:	01d00193          	addi	x3,x0,29
+ 3a0:	15df1063          	bne	x30,x29,0x4e0
+ 3a4:	00000213          	addi	x4,x0,0
+ 3a8:	00b00113          	addi	x2,x0,11
+ 3ac:	00e00093          	addi	x1,x0,14
+ 3b0:	00000013          	addi	x0,x0,0
+ 3b4:	00208f33          	add	x30,x1,x2
+ 3b8:	00120213          	addi	x4,x4,1 # 0x1
+ 3bc:	00200293          	addi	x5,x0,2
+ 3c0:	fe5214e3          	bne	x4,x5,0x3a8
+ 3c4:	01900e93          	addi	x29,x0,25
+ 3c8:	01e00193          	addi	x3,x0,30
+ 3cc:	11df1a63          	bne	x30,x29,0x4e0
+ 3d0:	00000213          	addi	x4,x0,0
+ 3d4:	00b00113          	addi	x2,x0,11
+ 3d8:	00f00093          	addi	x1,x0,15
+ 3dc:	00000013          	addi	x0,x0,0
+ 3e0:	00000013          	addi	x0,x0,0
+ 3e4:	00208f33          	add	x30,x1,x2
+ 3e8:	00120213          	addi	x4,x4,1 # 0x1
+ 3ec:	00200293          	addi	x5,x0,2
+ 3f0:	fe5212e3          	bne	x4,x5,0x3d4
+ 3f4:	01a00e93          	addi	x29,x0,26
+ 3f8:	01f00193          	addi	x3,x0,31
+ 3fc:	0fdf1263          	bne	x30,x29,0x4e0
+ 400:	00000213          	addi	x4,x0,0
+ 404:	00b00113          	addi	x2,x0,11
+ 408:	00000013          	addi	x0,x0,0
+ 40c:	00d00093          	addi	x1,x0,13
+ 410:	00208f33          	add	x30,x1,x2
+ 414:	00120213          	addi	x4,x4,1 # 0x1
+ 418:	00200293          	addi	x5,x0,2
+ 41c:	fe5214e3          	bne	x4,x5,0x404
+ 420:	01800e93          	addi	x29,x0,24
+ 424:	02000193          	addi	x3,x0,32
+ 428:	0bdf1c63          	bne	x30,x29,0x4e0
+ 42c:	00000213          	addi	x4,x0,0
+ 430:	00b00113          	addi	x2,x0,11
+ 434:	00000013          	addi	x0,x0,0
+ 438:	00e00093          	addi	x1,x0,14
+ 43c:	00000013          	addi	x0,x0,0
+ 440:	00208f33          	add	x30,x1,x2
+ 444:	00120213          	addi	x4,x4,1 # 0x1
+ 448:	00200293          	addi	x5,x0,2
+ 44c:	fe5212e3          	bne	x4,x5,0x430
+ 450:	01900e93          	addi	x29,x0,25
+ 454:	02100193          	addi	x3,x0,33
+ 458:	09df1463          	bne	x30,x29,0x4e0
+ 45c:	00000213          	addi	x4,x0,0
+ 460:	00b00113          	addi	x2,x0,11
+ 464:	00000013          	addi	x0,x0,0
+ 468:	00000013          	addi	x0,x0,0
+ 46c:	00f00093          	addi	x1,x0,15
+ 470:	00208f33          	add	x30,x1,x2
+ 474:	00120213          	addi	x4,x4,1 # 0x1
+ 478:	00200293          	addi	x5,x0,2
+ 47c:	fe5212e3          	bne	x4,x5,0x460
+ 480:	01a00e93          	addi	x29,x0,26
+ 484:	02200193          	addi	x3,x0,34
+ 488:	05df1c63          	bne	x30,x29,0x4e0
+ 48c:	00f00093          	addi	x1,x0,15
+ 490:	00100133          	add	x2,x0,x1
+ 494:	00f00e93          	addi	x29,x0,15
+ 498:	02300193          	addi	x3,x0,35
+ 49c:	05d11263          	bne	x2,x29,0x4e0
+ 4a0:	02000093          	addi	x1,x0,32
+ 4a4:	00008133          	add	x2,x1,x0
+ 4a8:	02000e93          	addi	x29,x0,32
+ 4ac:	02400193          	addi	x3,x0,36
+ 4b0:	03d11863          	bne	x2,x29,0x4e0
+ 4b4:	000000b3          	add	x1,x0,x0
+ 4b8:	00000e93          	addi	x29,x0,0
+ 4bc:	02500193          	addi	x3,x0,37
+ 4c0:	03d09063          	bne	x1,x29,0x4e0
+ 4c4:	01000093          	addi	x1,x0,16
+ 4c8:	01e00113          	addi	x2,x0,30
+ 4cc:	00208033          	add	x0,x1,x2
+ 4d0:	00000e93          	addi	x29,x0,0
+ 4d4:	02600193          	addi	x3,x0,38
+ 4d8:	01d01463          	bne	x0,x29,0x4e0
+ 4dc:	00301c63          	bne	x0,x3,0x4f4
+ 4e0:	0ff0000f          	fence	iorw,iorw
+ 4e4:	00018063          	beq	x3,x0,0x4e4
+ 4e8:	00119193          	slli	x3,x3,0x1
+ 4ec:	0011e193          	ori	x3,x3,1
+ 4f0:	00000073          	ecall
+ 4f4:	0ff0000f          	fence	iorw,iorw
+ 4f8:	00100193          	addi	x3,x0,1
+ 4fc:	00000073          	ecall
+ 500:	c0001073          	unimp
+	...

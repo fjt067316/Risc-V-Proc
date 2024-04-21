@@ -1,0 +1,16 @@
+cat rv32ui-p-add.x | while read line ; do echo ".word 0x$line" >> foo.s; done
+riscv64-unknown-elf-gcc -c foo.s
+riscv64-unknown-elf-objdump -M numeric -M "no-aliases" -d foo.o > rv32ui-p-add.txt
+
+
+cat vowel.x | while read line ; do echo ".word 0x$line" >> foo.s; done
+riscv64-unknown-elf-gcc -c foo.s
+riscv64-unknown-elf-objdump -M numeric -M "no-aliases" -d foo.o > vowel.txt
+
+
+[F] pc_address content
+[D] pc_address opcode rd rs1 rs2 funct3 funct7 imm shamt
+[R] addr_rs1 addr_rs2 data_rs1 data_rs2
+[E] pc_address alu_result branch_taken
+[M] pc_address memory_address read_write access_size memory_data
+[W] pc_address write_enable write_rd data_rd
